@@ -1,6 +1,6 @@
 # Alien-Invasion
 
-  Python OOP
+  Python  OOP
 
 
 A modular, desktop arcade game developed to apply object-oriented design principles.
